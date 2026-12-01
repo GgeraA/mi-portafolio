@@ -127,11 +127,4 @@ export const certifications: Certification[] = [
     year: 2024,
     category: "Cloud & Sistemas",
   },
-  {
-    id: "it-essentials",
-    name: "IT Essentials",
-    issuer: "Cisco Networking Academy",
-    year: 2022,
-    category: "Cloud & Sistemas",
-  },
 ];
