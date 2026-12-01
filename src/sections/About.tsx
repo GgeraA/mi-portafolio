@@ -9,22 +9,23 @@ import {
 
 import SectionHeading from "../components/SectionHeading";
 import { educationRecords } from "../data/education";
+import { profile } from "../data/profile";
 
 const specialties = [
   {
     icon: Code2,
-    title: "Desarrollo web",
-    description: "Interfaces y aplicaciones funcionales.",
+    title: "Front-end y full stack",
+    description: "Angular, React y Node.js en producción.",
   },
   {
     icon: Layers3,
-    title: "Software multiplataforma",
-    description: "Experiencia en soluciones web y móviles.",
+    title: "Móvil",
+    description: "Apps con Flutter y rediseño de interfaces.",
   },
   {
     icon: Database,
-    title: "Gestión de datos",
-    description: "Bases de datos SQL y NoSQL.",
+    title: "Datos, IA y Scrum",
+    description: "SQL y NoSQL, n8n, Power BI y rol de Product Owner.",
   },
 ];
 
@@ -39,7 +40,7 @@ export default function About() {
           number="01"
           eyebrow="Sobre mí"
           title="Más allá del código."
-          description="Mi trayectoria combina formación en ingeniería, desarrollo de aplicaciones y participación en proyectos para organizaciones reales."
+          description="Ingeniería, estadías profesionales y proyectos propios, con foco en código limpio y usable."
         />
 
         <div className="grid items-start gap-12 lg:grid-cols-[1.15fr_1fr] lg:gap-20">
@@ -50,26 +51,10 @@ export default function About() {
               Desarrollo con propósito.
             </h3>
 
-            <div className="space-y-5 text-base leading-8 text-zinc-400">
-              <p>
-                Soy Gerardo Hernández López, desarrollador de
-                software con formación en Ingeniería en
-                Desarrollo y Gestión de Software.
-              </p>
-
-              <p>
-                He participado en proyectos de desarrollo
-                frontend, rediseño de aplicaciones móviles,
-                sistemas de gestión y soluciones orientadas
-                a la administración de información.
-              </p>
-
-              <p>
-                Mi enfoque combina funcionalidad, usabilidad
-                y organización del código, buscando crear
-                soluciones que respondan a necesidades reales
-                y puedan evolucionar con el tiempo.
-              </p>
+            <div className="max-w-[65ch] space-y-5 text-base leading-8 text-zinc-400">
+              {profile.summary.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
             </div>
 
             <div className="mt-10 grid gap-4 sm:grid-cols-3">
@@ -156,10 +141,34 @@ export default function About() {
 
             <div className="mt-9 border-t border-white/10 pt-6">
               <p className="text-sm leading-7 text-zinc-400">
-                Formación complementaria en desarrollo web,
-                inteligencia artificial, metodologías ágiles,
-                Linux y ciberseguridad.
+                Formación complementaria en desarrollo con IA,
+                metodologías ágiles, Linux y ciberseguridad.
               </p>
+
+              <dl className="mt-6 grid gap-5 sm:grid-cols-2">
+                <div>
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-violet-400">
+                    Idiomas
+                  </dt>
+                  {profile.languages.map((language) => (
+                    <dd key={language.name} className="mt-2 text-sm text-zinc-300">
+                      {language.name}
+                      <span className="text-zinc-500"> · {language.level}</span>
+                    </dd>
+                  ))}
+                </div>
+
+                <div>
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-violet-400">
+                    Habilidades blandas
+                  </dt>
+                  {profile.softSkills.map((skill) => (
+                    <dd key={skill} className="mt-2 text-sm text-zinc-300">
+                      {skill}
+                    </dd>
+                  ))}
+                </div>
+              </dl>
             </div>
           </div>
         </div>

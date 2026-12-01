@@ -15,7 +15,7 @@ export default function TechStack() {
           number="02"
           eyebrow="Tecnologías"
           title="Herramientas con las que construyo."
-          description="Tecnologías y lenguajes con los que he trabajado durante mi formación y experiencia en desarrollo de software."
+          description="Lo que uso en estadías profesionales y proyectos propios, de la interfaz a la base de datos."
         />
 
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -27,10 +27,12 @@ export default function TechStack() {
           ))}
         </div>
 
-        <p className="mt-10 max-w-3xl text-sm leading-7 text-zinc-500">
-          Continúo ampliando mis conocimientos y explorando
-          nuevas herramientas para desarrollar soluciones
-          más eficientes y mantenibles.
+        <p className="mt-10 flex max-w-3xl items-center gap-3 text-sm leading-7 text-zinc-400">
+          <span
+            aria-hidden="true"
+            className="h-1.5 w-1.5 shrink-0 rounded-full bg-violet-400"
+          />
+          Dominio avanzado: Angular, HTML5, CSS3, SQL Server y Firebase.
         </p>
       </div>
     </section>

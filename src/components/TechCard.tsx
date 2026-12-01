@@ -5,6 +5,8 @@ import {
   Database,
   Smartphone,
   Layers,
+  Wrench,
+  Sparkles,
 } from "lucide-react";
 
 import type { TechnologyCategory } from "../data/technologies";
@@ -18,6 +20,8 @@ const icons = {
   backend: Server,
   databases: Database,
   mobile: Smartphone,
+  tools: Wrench,
+  ai: Sparkles,
 } as const;
 
 export default function TechCard({
@@ -49,15 +53,21 @@ export default function TechCard({
         {category.technologies.map((tech) => (
           <span
             key={tech.name}
-            title={tech.level ?? tech.name}
-            className="rounded-md border border-white/10 bg-white/5 px-3 py-2 text-xs font-medium text-zinc-300 transition-colors group-hover:border-violet-500/20"
+            title={tech.level ? `${tech.name} · ${tech.level}` : tech.name}
+            className={`inline-flex items-center gap-2 rounded-md border px-3 py-2 text-xs font-medium transition-colors ${
+              tech.level
+                ? "border-violet-500/30 bg-violet-500/10 text-violet-100"
+                : "border-white/10 bg-white/5 text-zinc-300 group-hover:border-violet-500/20"
+            }`}
           >
-            {tech.name}
             {tech.level && (
-              <span className="mt-1 block text-[10px] font-normal text-zinc-500">
-                {tech.level}
-              </span>
+              <span
+                aria-hidden="true"
+                className="h-1.5 w-1.5 rounded-full bg-violet-400"
+              />
             )}
+            {tech.name}
+            {tech.level && <span className="sr-only"> ({tech.level})</span>}
           </span>
         ))}
       </div>

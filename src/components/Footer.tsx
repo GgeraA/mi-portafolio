@@ -47,9 +47,8 @@ export default function Footer() {
             </p>
 
             <p className="mt-4 max-w-sm text-sm leading-7 text-zinc-500">
-              Desarrollo soluciones digitales enfocadas
-              en funcionalidad, usabilidad y evolución
-              tecnológica.
+              Front-end, full stack y móvil con código limpio
+              y usable. {profile.location}.
             </p>
           </div>
 

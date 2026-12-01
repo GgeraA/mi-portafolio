@@ -1,5 +1,5 @@
 
-import { ArrowUpRight, ImageIcon } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import type { Project } from "../types/project";
 
 interface ProjectCardProps {
@@ -29,11 +29,23 @@ export default function ProjectCard({
                         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                 ) : (
-                    <div className="flex h-full flex-col items-center justify-center gap-3 text-zinc-600">
-                        <ImageIcon size={34} strokeWidth={1.3} />
-                        <span className="text-xs">
-                            Vista previa pendiente
+                    <div
+                        aria-hidden="true"
+                        className="bg-grid relative flex h-full flex-col justify-end gap-3 bg-gradient-to-br from-[#12202a] to-[#0d1417] p-6"
+                    >
+                        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-violet-400/80">
+                            {project.period}
                         </span>
+                        <div className="flex flex-wrap gap-1.5">
+                            {project.technologies.slice(0, 4).map((technology) => (
+                                <span
+                                    key={technology}
+                                    className="rounded border border-white/10 bg-black/30 px-2 py-1 font-mono text-[11px] text-zinc-300"
+                                >
+                                    {technology}
+                                </span>
+                            ))}
+                        </div>
                     </div>
                 )}
 
@@ -48,7 +60,7 @@ export default function ProjectCard({
                     }`}
             >
                 {featured && (
-                    <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-violet-400">
+                    <p className="mb-4 font-mono text-xs font-medium uppercase tracking-[0.2em] text-violet-400">
                         Proyecto destacado
                     </p>
                 )}

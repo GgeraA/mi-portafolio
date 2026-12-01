@@ -82,10 +82,10 @@ export default function Contact() {
             </h3>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-zinc-400">
-              Estoy interesado en colaborar en proyectos de
-              desarrollo de software, aportar soluciones
-              tecnológicas y explorar nuevas oportunidades
-              profesionales.
+              {profile.availability}, donde pueda aportar
+              código limpio y usable y seguir creciendo en un
+              equipo. También colaboro en proyectos de
+              desarrollo web, móvil y full stack.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
@@ -166,8 +166,8 @@ export default function Contact() {
             </div>
 
             <p className="mt-7 border-t border-white/10 pt-6 text-xs leading-6 text-zinc-500">
-              Puedes escribirme directamente por correo o
-              contactarme mediante mis perfiles profesionales.
+              Basado en {profile.location}. Respondo por correo o
+              LinkedIn.
             </p>
           </div>
         </div>

@@ -6,6 +6,7 @@ import {
   ExternalLink,
   GraduationCap,
   Layers3,
+  Rocket,
 } from "lucide-react";
 
 import type { Experience } from "../types/experience";
@@ -16,6 +17,7 @@ interface ExperienceCardProps {
 
 const typeIcons = {
   Profesional: BriefcaseBusiness,
+  Emprendimiento: Rocket,
   Proyecto: Layers3,
   Formación: GraduationCap,
 };

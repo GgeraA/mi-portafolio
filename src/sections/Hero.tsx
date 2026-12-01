@@ -64,6 +64,15 @@ export default function Hero() {
             {profile.description}
           </p>
 
+          {/* Disponibilidad y stack */}
+          <p className="mt-6 flex items-center gap-2 text-sm text-zinc-300">
+            <span
+              aria-hidden="true"
+              className="h-1.5 w-1.5 rounded-full bg-violet-400"
+            />
+            {profile.availability} · {profile.location}
+          </p>
+
           {/* Acciones principales */}
           <div className="mt-10 flex flex-wrap gap-4">
             <a
@@ -84,8 +93,23 @@ export default function Hero() {
             </a>
           </div>
 
+          {/* Stack principal */}
+          <ul
+            aria-label="Stack principal"
+            className="mt-10 flex flex-wrap gap-2"
+          >
+            {profile.heroStack.map((tech) => (
+              <li
+                key={tech}
+                className="rounded-md border border-white/10 bg-white/[0.03] px-3 py-1.5 font-mono text-xs text-zinc-300 transition-colors hover:border-violet-500/40 hover:text-white"
+              >
+                {tech}
+              </li>
+            ))}
+          </ul>
+
           {/* Redes y contacto */}
-          <div className="mt-12 flex flex-wrap items-center gap-7">
+          <div className="mt-10 flex flex-wrap items-center gap-7">
             {profile.social.github && (
               <a
                 href={profile.social.github}

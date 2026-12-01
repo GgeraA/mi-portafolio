@@ -1,6 +1,6 @@
-
 export type ExperienceType =
   | "Profesional"
+  | "Emprendimiento"
   | "Proyecto"
   | "Formación";
 

@@ -12,7 +12,7 @@ export const educationRecords: EducationRecord[] = [
       "Universidad Tecnológica del Norte de Guanajuato",
     startYear: 2024,
     endYear: 2026,
-    status: "Título en proceso",
+    status: "Egresado en junio de 2026 · Título en trámite",
     featured: true,
   },
   {
@@ -22,13 +22,16 @@ export const educationRecords: EducationRecord[] = [
       "Universidad Tecnológica del Norte de Guanajuato",
     startYear: 2022,
     endYear: 2024,
+    status: "Titulado",
   },
   {
     id: "technician",
     degree: "Técnico en Programación",
-    institution: "CBTis No. 148",
+    institution:
+      "Centro de Bachillerato Industrial y de Servicios No. 148",
     startYear: 2019,
     endYear: 2022,
+    status: "Titulado",
   },
 ];
 
@@ -42,7 +45,7 @@ export const certifications: Certification[] = [
   },
   {
     id: "ai-immersion",
-    name: "Inmersión Inteligencia Artificial en la Práctica",
+    name: "Inmersión en Inteligencia Artificial en la Práctica",
     issuer: "Daxus Latam",
     year: 2026,
     category: "IA",
@@ -116,6 +119,13 @@ export const certifications: Certification[] = [
     issuer: "Cisco Networking Academy",
     year: 2023,
     category: "Desarrollo",
+  },
+  {
+    id: "cobol",
+    name: "Capacitación en COBOL",
+    issuer: "Itiva",
+    year: 2024,
+    category: "Cloud & Sistemas",
   },
   {
     id: "it-essentials",
