@@ -28,7 +28,7 @@ export default function ExperienceCard({
   const detailsId = `experience-details-${experience.id}`;
 
   return (
-    <article className="group rounded-2xl border border-white/10 bg-[#14141E] p-6 transition-colors duration-300 hover:border-violet-500/40 sm:p-8">
+    <article className="group rounded-2xl border border-white/10 bg-[#12161B] p-6 transition-colors duration-300 hover:border-violet-500/40 sm:p-8">
       {/* Encabezado */}
       <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
         <div className="flex min-w-0 items-start gap-4">
@@ -45,7 +45,7 @@ export default function ExperienceCard({
               {experience.type}
             </span>
 
-            <h3 className="text-xl font-bold tracking-tight text-zinc-100">
+            <h3 className="text-xl font-semibold text-zinc-100">
               {experience.role}
             </h3>
 

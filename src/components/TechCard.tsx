@@ -27,7 +27,7 @@ export default function TechCard({
     icons[category.id as keyof typeof icons] ?? Layers;
 
   return (
-    <article className="group h-full rounded-2xl border border-white/10 bg-[#14141E] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/40 hover:bg-[#191923] sm:p-7">
+    <article className="group h-full rounded-2xl border border-white/10 bg-[#12161B] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/40 hover:bg-[#171C22] sm:p-7">
 
       <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-violet-500/20 bg-violet-500/10 transition-colors group-hover:bg-violet-500/20">
         <Icon

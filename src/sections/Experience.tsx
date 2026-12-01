@@ -11,7 +11,7 @@ export default function Experience() {
   return (
     <section
       id="experiencia"
-      className="relative border-t border-white/5 bg-[#0D0D14] py-24 lg:py-32"
+      className="relative border-t border-white/5 bg-[#0D1014] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <SectionHeading
@@ -48,7 +48,7 @@ export default function Experience() {
                 <div className="relative z-10 pt-7">
                   <span
                     aria-hidden="true"
-                    className="block h-[15px] w-[15px] rounded-full border-[4px] border-[#0D0D14] bg-violet-400 ring-1 ring-violet-500/40"
+                    className="block h-[15px] w-[15px] rounded-full border-[4px] border-[#0D1014] bg-violet-400 ring-1 ring-violet-500/40"
                   />
                 </div>
 

@@ -16,11 +16,11 @@ export default function ProjectCard({
     return (
         <article
             id={`proyecto-${project.id}`}
-            className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#14141E] transition-all duration-300 hover:border-violet-500/40 ${featured ? "lg:grid lg:grid-cols-2" : ""
+            className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#12161B] transition-all duration-300 hover:border-violet-500/40 ${featured ? "lg:grid lg:grid-cols-2" : ""
                 }`}
         >
             {/* Vista previa */}
-            <div className="relative aspect-video overflow-hidden bg-[#1C1C28] lg:group-hover:bg-[#222233]">
+            <div className="relative aspect-video overflow-hidden bg-[#1A2027] lg:group-hover:bg-[#202830]">
                 {project.image ? (
                     <img
                         src={`${import.meta.env.BASE_URL}${project.image}`}
@@ -37,7 +37,7 @@ export default function ProjectCard({
                     </div>
                 )}
 
-                <span className="absolute left-5 top-5 rounded-full border border-violet-500/30 bg-[#151021]/90 px-3 py-1.5 text-xs font-medium text-violet-300 backdrop-blur">
+                <span className="absolute left-5 top-5 rounded-full border border-violet-500/30 bg-[#0F1A1A]/90 px-3 py-1.5 text-xs font-medium text-violet-300 backdrop-blur">
                     {project.category}
                 </span>
             </div>
@@ -58,7 +58,7 @@ export default function ProjectCard({
                 </p>
 
                 <h3
-                    className={`font-bold tracking-tight text-zinc-100 ${featured ? "text-2xl lg:text-3xl" : "text-xl"
+                    className={`font-semibold text-zinc-100 ${featured ? "text-2xl lg:text-3xl" : "text-xl"
                         }`}
                 >
                     {project.title}

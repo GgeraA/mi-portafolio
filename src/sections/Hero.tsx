@@ -14,6 +14,11 @@ export default function Hero() {
       id="inicio"
       className="relative isolate flex min-h-screen items-center overflow-hidden pt-20"
     >
+      <div
+        aria-hidden="true"
+        className="bg-grid pointer-events-none absolute inset-0 -z-10"
+      />
+
       {/* Iluminación ambiental */}
       <div
         aria-hidden="true"
@@ -22,17 +27,20 @@ export default function Hero() {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-0 -z-10 h-[300px] w-[300px] rounded-full bg-indigo-700/10 blur-[120px]"
+        className="pointer-events-none absolute bottom-0 left-0 -z-10 h-[300px] w-[300px] rounded-full bg-cyan-700/10 blur-[120px]"
       />
 
       <div className="mx-auto w-full max-w-7xl px-6 py-24 lg:px-10">
-        <div className="max-w-4xl animate-fade-up">
+        <div className="stagger max-w-4xl">
 
           {/* Especialización */}
           <div className="mb-8 inline-flex max-w-full flex-wrap items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/10 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-violet-400 shadow-[0_0_12px_#a78bfa]" />
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-violet-400 opacity-60" />
+              <span className="relative h-2 w-2 rounded-full bg-violet-400" />
+            </span>
 
-            <span className="text-xs font-semibold tracking-wide text-violet-200">
+            <span className="font-mono text-xs font-medium tracking-wide text-violet-200">
               {profile.role} · {profile.specialization}
             </span>
           </div>
@@ -43,7 +51,7 @@ export default function Hero() {
             <span className="text-violet-400">.</span>
           </p>
 
-          <h1 className="max-w-4xl text-5xl font-extrabold leading-[1.1] tracking-[-0.05em] sm:text-6xl lg:text-7xl">
+          <h1 className="max-w-4xl text-5xl font-semibold leading-[1.05] sm:text-6xl lg:text-7xl xl:text-8xl">
             Transformo ideas en
             <br className="hidden sm:block" />
             <span className="gradient-text">
@@ -60,7 +68,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-wrap gap-4">
             <a
               href="#proyectos"
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-violet-600 px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-violet-700"
+              className="inline-flex items-center justify-center gap-2 rounded-lg bg-violet-600 px-6 py-3.5 text-sm font-semibold text-white shadow-[0_8px_30px_-8px_rgba(20,184,166,0.6)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-violet-700"
             >
               Explorar proyectos
               <ArrowUpRight size={18} />
@@ -69,7 +77,7 @@ export default function Hero() {
             <a
               href={`${import.meta.env.BASE_URL}${profile.resume}`}
               download
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900/40 px-6 py-3.5 text-sm font-semibold text-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:border-violet-400"
+              className="inline-flex items-center justify-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900/40 px-6 py-3.5 text-sm font-semibold text-zinc-200 transition-all duration-300 hover:-translate-y-0.5 hover:border-violet-400 hover:bg-white/5"
             >
               Descargar CV
               <Download size={18} />
@@ -119,10 +127,10 @@ export default function Hero() {
         aria-label="Desplazarse a Sobre mí"
         className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-zinc-500 transition hover:text-violet-300 lg:flex"
       >
-        <span className="text-[10px] font-medium tracking-[0.2em]">
+        <span className="font-mono text-[10px] font-medium tracking-[0.2em]">
           SCROLL TO EXPLORE
         </span>
-        <ChevronDown size={18} />
+        <ChevronDown size={18} className="animate-bounce" />
       </a>
     </section>
   );

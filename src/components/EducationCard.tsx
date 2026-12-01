@@ -14,7 +14,7 @@ export default function EducationCard({
       className={`flex h-full flex-col rounded-2xl border p-6 transition-colors duration-300 sm:p-7 ${
         education.featured
           ? "border-violet-500/40 bg-violet-500/[0.07]"
-          : "border-white/10 bg-[#14141E] hover:border-violet-500/30"
+          : "border-white/10 bg-[#12161B] hover:border-violet-500/30"
       }`}
     >
       <div className="mb-6 flex items-start justify-between gap-3">

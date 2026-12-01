@@ -14,11 +14,13 @@ export default function SectionHeading({
 }: SectionHeadingProps) {
   return (
     <div className="mb-12 max-w-3xl lg:mb-16">
-      <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-violet-400">
-        {number} / {eyebrow}
+      <p className="mb-5 flex items-center gap-3 font-mono text-xs font-medium uppercase tracking-[0.2em] text-violet-400">
+        <span>{number}</span>
+        <span aria-hidden="true" className="h-px w-10 bg-violet-400/50" />
+        <span>{eyebrow}</span>
       </p>
 
-      <h2 className="text-3xl font-bold tracking-tight text-zinc-100 sm:text-4xl lg:text-5xl">
+      <h2 className="text-3xl font-semibold text-zinc-100 sm:text-4xl lg:text-5xl">
         {title}
       </h2>
 

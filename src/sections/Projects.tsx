@@ -43,7 +43,7 @@ export default function Projects() {
     return (
         <section
             id="proyectos"
-            className="border-t border-white/5 bg-[#09090F] py-24 lg:py-32"
+            className="border-t border-white/5 bg-[#0A0C0F] py-24 lg:py-32"
         >
             <div className="mx-auto max-w-7xl px-6 lg:px-10">
                 <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
@@ -77,7 +77,7 @@ export default function Projects() {
                                 onClick={() => setActiveFilter(filter)}
                                 className={`rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors ${isActive
                                         ? "border-violet-500 bg-violet-600 text-white"
-                                        : "border-white/10 bg-[#14141E] text-zinc-400 hover:border-violet-500/40 hover:text-white"
+                                        : "border-white/10 bg-[#12161B] text-zinc-400 hover:border-violet-500/40 hover:text-white"
                                     }`}
                             >
                                 {filter}
@@ -112,7 +112,7 @@ export default function Projects() {
 
                 {/* Sin resultados */}
                 {filteredProjects.length === 0 && (
-                    <div className="rounded-2xl border border-white/10 bg-[#14141E] px-6 py-16 text-center">
+                    <div className="rounded-2xl border border-white/10 bg-[#12161B] px-6 py-16 text-center">
                         <p className="text-lg font-semibold text-zinc-200">
                             No hay proyectos en esta categoría.
                         </p>

@@ -8,7 +8,7 @@ export default function TechStack() {
   return (
     <section
       id="tecnologias"
-      className="relative border-t border-white/5 bg-[#0D0D14] py-24 lg:py-32"
+      className="relative border-t border-white/5 bg-[#0D1014] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <SectionHeading

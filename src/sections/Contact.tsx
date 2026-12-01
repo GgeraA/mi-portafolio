@@ -43,7 +43,7 @@ export default function Contact() {
   return (
     <section
       id="contacto"
-      className="relative isolate overflow-hidden border-t border-white/5 bg-[#09090F] py-24 lg:py-36"
+      className="relative isolate overflow-hidden border-t border-white/5 bg-[#0A0C0F] py-24 lg:py-36"
     >
       {/* Resplandor ambiental */}
       <div
@@ -112,7 +112,7 @@ export default function Contact() {
           </div>
 
           {/* Columna derecha */}
-          <div className="rounded-2xl border border-white/10 bg-[#14141E] p-6 sm:p-8">
+          <div className="rounded-2xl border border-white/10 bg-[#12161B] p-6 sm:p-8">
             <h3 className="text-xl font-semibold text-zinc-100">
               Encuéntrame aquí
             </h3>

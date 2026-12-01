@@ -79,7 +79,7 @@ export default function About() {
                 return (
                   <div
                     key={item.title}
-                    className="rounded-xl border border-white/10 bg-[#14141E] p-5 transition duration-300 hover:border-violet-500/40"
+                    className="rounded-xl border border-white/10 bg-[#12161B] p-5 transition duration-300 hover:border-violet-500/40"
                   >
                     <Icon
                       size={23}
@@ -108,7 +108,7 @@ export default function About() {
           </div>
 
           {/* Columna derecha */}
-          <div className="rounded-2xl border border-white/10 bg-[#14141E] p-6 sm:p-8">
+          <div className="rounded-2xl border border-white/10 bg-[#12161B] p-6 sm:p-8">
             <div className="mb-8 flex items-center gap-3">
               <div className="rounded-lg bg-violet-500/10 p-3">
                 <GraduationCap
@@ -137,7 +137,7 @@ export default function About() {
                       : "relative pb-9"
                   }
                 >
-                  <span className="absolute -left-[34px] top-1 h-3 w-3 rounded-full border-[3px] border-[#14141E] bg-violet-400" />
+                  <span className="absolute -left-[34px] top-1 h-3 w-3 rounded-full border-[3px] border-[#12161B] bg-violet-400" />
 
                   <p className="mb-2 text-xs font-semibold tracking-wide text-violet-400">
                     {item.startYear} — {item.endYear}

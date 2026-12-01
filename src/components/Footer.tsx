@@ -22,7 +22,7 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/10 bg-[#0D0D14]">
+    <footer className="border-t border-white/10 bg-[#0D1014]">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
 
         {/* Contenido principal */}
@@ -33,7 +33,7 @@ export default function Footer() {
             <a
               href="#inicio"
               aria-label="Volver al inicio"
-              className="inline-flex items-center gap-1 text-2xl font-extrabold tracking-tight"
+              className="inline-flex items-center gap-1 text-2xl font-semibold tracking-tight"
             >
               <span className="text-white">GH</span>
               <span className="text-violet-400">.</span>

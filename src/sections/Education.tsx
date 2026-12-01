@@ -55,7 +55,7 @@ export default function Education() {
   return (
     <section
       id="educacion"
-      className="border-t border-white/5 bg-[#09090F] py-24 lg:py-32"
+      className="border-t border-white/5 bg-[#0A0C0F] py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <SectionHeading
@@ -124,7 +124,7 @@ export default function Education() {
                   className={`rounded-lg border px-4 py-2.5 text-sm font-medium transition-colors ${
                     selected
                       ? "border-violet-500 bg-violet-600 text-white"
-                      : "border-white/10 bg-[#14141E] text-zinc-400 hover:border-violet-500/40 hover:text-white"
+                      : "border-white/10 bg-[#12161B] text-zinc-400 hover:border-violet-500/40 hover:text-white"
                   }`}
                 >
                   {filter}

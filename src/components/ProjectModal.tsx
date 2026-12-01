@@ -40,11 +40,11 @@ export default function ProjectModal({
                 }
             }}
             aria-labelledby="project-dialog-title"
-            className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-2xl border border-white/10 bg-[#14141E] p-0 text-zinc-100 shadow-2xl backdrop:bg-black/80 backdrop:backdrop-blur-sm"
+            className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-2xl border border-white/10 bg-[#12161B] p-0 text-zinc-100 shadow-2xl backdrop:bg-black/80 backdrop:backdrop-blur-sm"
         >
             {project && (
                 <div>
-                    <div className="sticky top-0 z-10 flex justify-end border-b border-white/10 bg-[#14141E]/95 px-5 py-4 backdrop-blur">
+                    <div className="sticky top-0 z-10 flex justify-end border-b border-white/10 bg-[#12161B]/95 px-5 py-4 backdrop-blur">
                         <button
                             type="button"
                             onClick={() => dialogRef.current?.close()}
@@ -71,7 +71,7 @@ export default function ProjectModal({
 
                             <h2
                                 id="project-dialog-title"
-                                className="text-2xl font-bold tracking-tight sm:text-3xl"
+                                className="text-2xl font-semibold sm:text-3xl"
                             >
                                 {project.title}
                             </h2>

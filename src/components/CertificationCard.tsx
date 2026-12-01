@@ -33,7 +33,7 @@ export default function CertificationCard({
   const Icon = categoryIcons[certification.category];
 
   return (
-    <article className="group flex h-full flex-col rounded-2xl border border-white/10 bg-[#14141E] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/40 hover:bg-[#191923] motion-reduce:transform-none sm:p-7">
+    <article className="group flex h-full flex-col rounded-2xl border border-white/10 bg-[#12161B] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/40 hover:bg-[#171C22] motion-reduce:transform-none sm:p-7">
       <div className="mb-6 flex items-start justify-between gap-3">
         <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-violet-500/20 bg-violet-500/10">
           <Icon
